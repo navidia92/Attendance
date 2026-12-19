@@ -1,4 +1,4 @@
-const CACHE = 'attendance-pwa-v3';
+const CACHE = 'attendance-pwa-v4';
 const CORE = ['./', './index.html', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
